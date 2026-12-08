@@ -123,6 +123,15 @@ export const PALETTE = {
     },
     display: { bright: '#4da3ff', shine: '#e3f0ff', panel: '#05080d', dark: '#0969da', deep: '#0a3069', unlit: 0.1 },
   },
+  // Classic: a deeper pink on white, so it reads as text; a neon one on dark. Display: lit pink LEDs
+  // on a plum-black panel.
+  pink: {
+    classic: {
+      light: { accent: '#d6336c', heat: ['#ffc2d8', '#ff7fa8', '#d6336c', '#8a1e46'], highlight: '#a61e4d' },
+      dark: { accent: '#ff7ac6', heat: ['#4a1030', '#8f1a4a', '#d6336c', '#ff9ed8'], highlight: '#ff7ac6' },
+    },
+    display: { bright: '#ff7ac6', shine: '#ffe6f4', panel: '#12060f', dark: '#d6336c', deep: '#8a1e46', unlit: 0.1 },
+  },
 } satisfies Record<string, Colour>;
 
 /** A colour other than github's own. */
