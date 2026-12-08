@@ -130,7 +130,7 @@ export const PALETTE = {
       light: { accent: '#d6336c', heat: ['#ffc2d8', '#ff7fa8', '#d6336c', '#8a1e46'], highlight: '#a61e4d' },
       dark: { accent: '#ff7ac6', heat: ['#4a1030', '#8f1a4a', '#d6336c', '#ff9ed8'], highlight: '#ff7ac6' },
     },
-    display: { bright: '#ff7ac6', shine: '#ffe6f4', panel: '#12060f', dark: '#d6336c', deep: '#8a1e46', unlit: 0.1 },
+    display: { bright: '#ff7ac6', shine: '#ffe6f4', panel: '#12060f', dark: '#e8447f', deep: '#a9205c', unlit: 0.1 },
   },
 } satisfies Record<string, Colour>;
 
